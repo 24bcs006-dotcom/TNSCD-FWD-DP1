@@ -1,0 +1,163 @@
+/* General Styles */
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  margin: 0;
+
+  padding: 0;
+
+  line-height: 1.6;
+
+}
+
+header {
+
+  text-align: center;
+
+  padding: 20px;
+
+  background: #f4f4f4;
+
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: center;
+
+  background: #4a90e2;
+
+  padding: 10px;
+
+}
+
+nav a {
+
+  color: white;
+
+  margin: 0 15px;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+}
+
+nav a:hover {
+
+  text-decoration: underline;
+
+}
+
+section {
+
+  padding: 20px;
+
+}
+
+.projects {
+
+  display: flex;
+
+  gap: 15px;
+
+  flex-wrap: wrap;
+
+}
+
+.project-card {
+
+  background: #f9f9f9;
+
+  padding: 15px;
+
+  border-radius: 8px;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+  flex: 1;
+
+  min-width: 200px;
+
+}
+
+/* Contact form styling */
+
+#contactForm {
+
+  display: flex;
+
+  flex-direction: column;
+
+  max-width: 400px;
+
+  margin: auto;
+
+}
+
+#contactForm input,
+
+#contactForm textarea {
+
+  margin: 10px 0;
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+}
+
+#contactForm button {
+
+  background: #4a90e2;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+}
+
+#contactForm button:hover {
+
+  background: #357ABD;
+
+}
+
+/* Success message */
+
+.success-message {
+
+  color: green;
+
+  font-size: 14px;
+
+  margin-top: 10px;
+
+  display: none; /* hidden by default */
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 10px;
+
+  background: #f4f4f4;
+
+  margin-top: 20px;
+
+}
